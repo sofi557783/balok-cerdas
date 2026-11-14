@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis Volume Balok – BALOK CERDAS</title>
+  <meta name="description" content="Kuis interaktif volume balok kelas VIII dengan nilai otomatis.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="kuis">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= KEPALA HALAMAN ================= -->
+    <section class="kepala-halaman">
+      <div class="container">
+        <div class="indikator-langkah">
+          <span>Langkah 6 dari 6</span>
+          <span class="titik-langkah" aria-hidden="true">
+            <i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="sekarang"></i>
+          </span>
+        </div>
+        <h1>Kuis Volume Balok</h1>
+        <p>Saatnya menguji kemampuanmu! 10 soal pilihan ganda, nilainya langsung keluar di akhir.</p>
+      </div>
+    </section>
+
+    <section class="bagian">
+      <div class="container wadah-kuis">
+
+        <!-- ===== LAYAR 1: ISI NAMA ===== -->
+        <div class="layar-kuis" id="layar-nama">
+          <div class="kartu kartu-kuis">
+            <img src="assets/avatar-sofi.svg" alt="Avatar Ka Sofi" class="avatar-kuis">
+            <h2>Siap ikut kuis?</h2>
+            <p class="teks-lembut">Tulis namamu dulu, ya. Namamu akan muncul di hasil akhir.</p>
+
+            <form id="form-nama" novalidate>
+              <div class="isian">
+                <label for="in-nama">Nama lengkap</label>
+                <input id="in-nama" type="text" placeholder="Rani Putri" autocomplete="name" maxlength="40">
+                <small class="pesan-error" id="err-nama"></small>
+              </div>
+              <button type="submit" class="btn btn-utama btn-penuh">Mulai kuis →</button>
+            </form>
+
+            <ul class="aturan-kuis">
+              <li>📝 <b>10 soal</b> pilihan ganda, urutannya acak</li>
+              <li>✅ Setiap jawaban benar bernilai <b>10</b></li>
+              <li>💡 Setelah menjawab, langsung ada pembahasannya</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== LAYAR 2: SOAL ===== -->
+        <div class="layar-kuis" id="layar-soal" hidden>
+          <div class="kartu kartu-kuis kuis-soal">
+            <div class="kuis-atas">
+              <span id="info-nomor">Soal 1 dari 10</span>
+              <span id="info-skor">Benar: 0</span>
+            </div>
+            <div class="progres" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progres">
+              <div class="progres-isi" id="progres-isi"></div>
+            </div>
+
+            <h2 class="teks-soal" id="teks-soal" tabindex="-1"></h2>
+            <div class="pilihan-kuis" id="pilihan-kuis" role="group" aria-labelledby="teks-soal"></div>
+
+            <div class="umpan-kuis" id="umpan-kuis" aria-live="polite" hidden></div>
+
+            <div class="aksi-kuis">
+              <button class="btn btn-utama" id="btn-lanjut" hidden>Soal berikutnya →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== LAYAR 3: HASIL ===== -->
+        <div class="layar-kuis" id="layar-hasil" hidden>
+          <div class="kartu kartu-kuis kuis-hasil">
+            <div class="lingkar-nilai" id="lingkar-nilai" style="--nilai:0">
+              <div><b id="angka-nilai">0</b><span>nilai</span></div>
+            </div>
+            <h2 id="judul-hasil" tabindex="-1">Selamat!</h2>
+            <p class="teks-lembut" id="detail-hasil"></p>
+            <div class="sapaan terang pesan-sofi">
+              <img src="assets/avatar-sofi.svg" alt="">
+              <div class="sapaan-balon">
+                <span class="sapaan-nama">Ka Sofi</span>
+                <span id="pesan-sofi"></span>
+              </div>
+            </div>
+            <div class="aksi-hasil">
+              <button class="btn btn-utama" id="btn-ulang">↺ Ulangi kuis</button>
+              <button class="btn btn-terang" id="btn-ganti-nama">Ganti nama</button>
+              <button class="btn btn-terang" id="btn-cetak">🖨️ Cetak hasil</button>
+            </div>
+            <p class="waktu-hasil" id="waktu-hasil"></p>
+          </div>
+
+          <div class="ringkasan">
+            <h3>Ringkasan jawabanmu</h3>
+            <ol id="daftar-ringkasan"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NAVIGASI ================= -->
+    <div class="container">
+      <nav class="navigasi-langkah" aria-label="Navigasi langkah belajar">
+        <a href="contoh-soal.html" class="btn-nav"><small>← Sebelumnya</small><b>Contoh Soal</b></a>
+        <a href="index.html" class="btn-nav lanjut"><small>Selesai 🎉</small><b>Kembali ke Beranda</b></a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/data-kuis.js"></script>
+  <script src="js/kuis.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Ukuran Balok – BALOK CERDAS</title>
+  <meta name="description" content="Simulasi interaktif: ubah panjang, lebar, dan tinggi balok lalu amati perubahan volumenya.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="simulasi">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= KEPALA HALAMAN ================= -->
+    <section class="kepala-halaman">
+      <div class="container">
+        <div class="indikator-langkah">
+          <span>Langkah 4 dari 6</span>
+          <span class="titik-langkah" aria-hidden="true">
+            <i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="sekarang"></i><i></i><i></i>
+          </span>
+        </div>
+        <h1>Simulasi Ukuran Balok</h1>
+        <p>Geser slider untuk mengubah panjang, lebar, dan tinggi. Amati bagaimana volumenya ikut berubah!</p>
+      </div>
+    </section>
+
+    <!-- ================= SIMULASI ================= -->
+    <section class="bagian">
+      <div class="container">
+        <div class="dua-kolom atas">
+          <div class="muncul">
+            <div class="panggung panggung-simulasi">
+              <div id="balok-simulasi" aria-hidden="true"></div>
+              <p class="panggung-petunjuk">Setiap kotak kecil di sisi balok = 1 satuan · ↻ geser untuk memutar</p>
+            </div>
+          </div>
+
+          <div class="muncul tunda-1">
+            <div class="kartu panel-slider">
+              <div class="slider-baris">
+                <label for="sl-p">Panjang (p)</label>
+                <input type="range" id="sl-p" min="1" max="10" step="1" value="5">
+                <output for="sl-p" id="out-p">5</output>
+              </div>
+              <div class="slider-baris">
+                <label for="sl-l">Lebar (l)</label>
+                <input type="range" id="sl-l" min="1" max="10" step="1" value="3">
+                <output for="sl-l" id="out-l">3</output>
+              </div>
+              <div class="slider-baris">
+                <label for="sl-t">Tinggi (t)</label>
+                <input type="range" id="sl-t" min="1" max="10" step="1" value="2">
+                <output for="sl-t" id="out-t">2</output>
+              </div>
+
+              <div class="layar-volume" aria-live="polite">
+                <small>Volume balok</small>
+                <div class="angka-volume"><b id="angka-volume">30</b> <span>satuan kubik</span></div>
+                <div class="rumus-volume" id="rumus-volume">V = 5 × 3 × 2 = 30</div>
+                <div class="info-kecil">Luas alas (p × l) = <b id="luas-alas">15</b> satuan persegi</div>
+              </div>
+
+              <p class="pesan-perubahan" id="pesan-perubahan" aria-live="polite">Coba geser salah satu slider!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EKSPERIMEN ================= -->
+    <section class="bagian peta-belajar">
+      <div class="container dua-kolom atas">
+        <div class="teks-materi muncul">
+          <span class="bagian-judul" style="text-align:left; margin:0"><span class="kecil">Eksperimen</span></span>
+          <h2>Apa yang terjadi jika ukurannya dilipatgandakan?</h2>
+          <p>Tekan tombol di bawah, lalu perhatikan berapa kali volumenya berubah.</p>
+          <div class="tombol-eksperimen">
+            <button class="btn btn-terang btn-kecil" data-kali="p">Panjang × 2</button>
+            <button class="btn btn-terang btn-kecil" data-kali="l">Lebar × 2</button>
+            <button class="btn btn-terang btn-kecil" data-kali="t">Tinggi × 2</button>
+            <button class="btn btn-terang btn-kecil" data-kali="pl">Panjang &amp; lebar × 2</button>
+            <button class="btn btn-utama btn-kecil" data-kali="plt">Semuanya × 2</button>
+            <button class="btn btn-terang btn-kecil" id="btn-acak">🎲 Acak</button>
+            <button class="btn btn-terang btn-kecil" id="btn-reset">↺ Kembali ke 2 × 2 × 2</button>
+          </div>
+        </div>
+
+        <div class="muncul tunda-1">
+          <h3>Kesimpulan yang bisa kamu temukan</h3>
+          <ul class="daftar-sifat">
+            <li><span>Jika <b>satu</b> ukuran dikali 2, volumenya menjadi <b>2 kali</b> lipat.</span></li>
+            <li><span>Jika <b>dua</b> ukuran dikali 2, volumenya menjadi <b>2 × 2 = 4 kali</b> lipat.</span></li>
+            <li><span>Jika <b>ketiga</b> ukuran dikali 2, volumenya menjadi <b>2 × 2 × 2 = 8 kali</b> lipat.</span></li>
+          </ul>
+          <p class="catatan-kecil">Jangan langsung percaya, buktikan sendiri dengan tombol eksperimen!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TANTANGAN ================= -->
+    <section class="bagian">
+      <div class="container" style="max-width:860px">
+        <div class="kartu-tantangan muncul">
+          <div class="tantangan-kepala">
+            <img src="assets/avatar-sofi.svg" alt="">
+            <div>
+              <span class="label-tantangan">🎯 Tantangan Ka Sofi</span>
+              <h2 id="teks-tantangan">Buat balok dengan volume <span id="target-volume">24</span> satuan kubik!</h2>
+              <p>Gunakan slider di atas. Temukan <b>3 balok dengan ukuran berbeda</b> yang volumenya sama.</p>
+            </div>
+          </div>
+
+          <div class="progres-tantangan">
+            <div class="bintang-tantangan" id="bintang-tantangan" aria-label="0 dari 3 ditemukan">
+              <span>☆</span><span>☆</span><span>☆</span>
+            </div>
+            <div class="temuan" id="daftar-temuan"><small>Balok yang sudah kamu temukan akan muncul di sini.</small></div>
+          </div>
+
+          <p class="pesan-tantangan" id="pesan-tantangan" aria-live="polite"></p>
+          <button class="btn btn-utama btn-kecil" id="btn-tantangan-baru">Tantangan baru</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NAVIGASI ================= -->
+    <div class="container">
+      <nav class="navigasi-langkah" aria-label="Navigasi langkah belajar">
+        <a href="kalkulator.html" class="btn-nav"><small>← Sebelumnya</small><b>Kalkulator</b></a>
+        <a href="contoh-soal.html" class="btn-nav lanjut"><small>Selanjutnya →</small><b>Contoh Soal</b></a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/balok3d.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/simulasi.js"></script>
+</body>
+</html>

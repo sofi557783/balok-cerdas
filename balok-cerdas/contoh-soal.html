@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Soal Volume Balok – BALOK CERDAS</title>
+  <meta name="description" content="10 contoh soal literasi matematika volume balok kelas VIII beserta pembahasan per tahap.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="contoh-soal">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= KEPALA HALAMAN ================= -->
+    <section class="kepala-halaman">
+      <div class="container">
+        <div class="indikator-langkah">
+          <span>Langkah 5 dari 6</span>
+          <span class="titik-langkah" aria-hidden="true">
+            <i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="selesai"></i><i class="sekarang"></i><i></i>
+          </span>
+        </div>
+        <h1>Contoh Soal &amp; Pembahasan</h1>
+        <p>10 soal literasi matematika tentang volume balok dalam kehidupan sehari-hari, lengkap dengan pembahasan per tahap.</p>
+      </div>
+    </section>
+
+    <!-- ================= PENGANTAR & PEDOMAN ================= -->
+    <section class="bagian" style="padding-bottom:1.5rem">
+      <div class="container dua-kolom atas">
+        <div class="muncul">
+          <div class="sapaan terang" style="max-width:none">
+            <img src="assets/avatar-sofi.svg" alt="Avatar Ka Sofi">
+            <div class="sapaan-balon">
+              <span class="sapaan-nama">Ka Sofi</span>
+              Di sini yang penting bukan cuma jawaban akhirnya, tapi <strong>langkah berpikirmu</strong>.
+              Kerjakan dulu di buku, lalu buka pembahasan dan cocokkan tahap demi tahap. Jujur, ya!
+            </div>
+          </div>
+        </div>
+
+        <div class="kartu pedoman muncul tunda-1">
+          <h3>📋 Cara menghitung skor</h3>
+          <ul>
+            <li>Setiap soal punya <b>6 tahap</b> penyelesaian. Setiap tahap bernilai <b>1 poin</b>, jadi skor maksimum <b>6 per soal</b>.</li>
+            <li>Tahap yang caranya benar tetap dapat poin walaupun ada salah hitung di tahap berikutnya.</li>
+            <li>Yang dinilai adalah <b>proses berpikir</b>, bukan hanya jawaban akhir.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAFTAR SOAL ================= -->
+    <section class="bagian" style="padding-top:1rem">
+      <div class="container" style="max-width:900px">
+        <div class="papan-skor" aria-live="polite">
+          <div>
+            <small>Menampilkan <b id="jumlah-soal">10</b> soal</small>
+            <div class="filter-indikator" id="filter-indikator" aria-label="Saring soal berdasarkan kemampuan"></div>
+          </div>
+          <div class="skor-total">
+            <small>Skor latihanmu</small>
+            <b><span id="skor-total">0</span> / <span id="skor-total-maks">60</span></b>
+            <button class="tombol-teks" id="btn-ulang-skor">↺ Ulangi</button>
+          </div>
+        </div>
+
+        <div id="daftar-soal" class="daftar-soal"></div>
+
+        <div class="skor-melayang" aria-hidden="true">
+          Skor <b><span id="skor-mini">0</span>/<span id="skor-mini-maks">60</span></b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NAVIGASI ================= -->
+    <div class="container">
+      <nav class="navigasi-langkah" aria-label="Navigasi langkah belajar">
+        <a href="simulasi.html" class="btn-nav"><small>← Sebelumnya</small><b>Simulasi</b></a>
+        <a href="kuis.html" class="btn-nav lanjut"><small>Selanjutnya →</small><b>Kuis</b></a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/data-soal.js"></script>
+  <script src="js/contoh-soal.js"></script>
+</body>
+</html>

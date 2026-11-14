@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Volume Balok – BALOK CERDAS</title>
+  <meta name="description" content="Kalkulator volume balok interaktif dengan langkah perhitungan dan konversi satuan.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="kalkulator">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= KEPALA HALAMAN ================= -->
+    <section class="kepala-halaman">
+      <div class="container">
+        <div class="indikator-langkah">
+          <span>Langkah 3 dari 6</span>
+          <span class="titik-langkah" aria-hidden="true">
+            <i class="selesai"></i><i class="selesai"></i><i class="sekarang"></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <h1>Kalkulator Volume</h1>
+        <p>Masukkan ukuran balok dan lihat langkah perhitungannya. Bisa juga untuk mencari ukuran yang belum diketahui!</p>
+      </div>
+    </section>
+
+    <section class="bagian">
+      <div class="container">
+        <div class="sapaan terang muncul" style="max-width:760px">
+          <img src="assets/avatar-sofi.svg" alt="Avatar Ka Sofi">
+          <div class="sapaan-balon">
+            <span class="sapaan-nama">Ka Sofi</span>
+            Coba hitung dulu di kepala atau di buku, lalu cek jawabanmu di sini. Kalkulator ini juga menunjukkan <strong>caranya</strong>, bukan cuma hasilnya.
+          </div>
+        </div>
+
+        <div class="dua-kolom atas kalkulator">
+          <!-- ===== FORMULIR ===== -->
+          <div class="kartu panel-kalkulator muncul">
+            <div class="tab-daftar" role="tablist" aria-label="Mode kalkulator">
+              <button class="tab" role="tab" id="tab-volume" aria-controls="form-volume" aria-selected="true">Hitung volume</button>
+              <button class="tab" role="tab" id="tab-cari" aria-controls="form-cari" aria-selected="false">Cari ukuran</button>
+            </div>
+
+            <!-- Mode 1: hitung volume -->
+            <form id="form-volume" role="tabpanel" aria-labelledby="tab-volume" novalidate>
+              <div class="baris-isian">
+                <div class="isian">
+                  <label for="in-p">Panjang (p)</label>
+                  <input id="in-p" type="text" inputmode="decimal" placeholder="8" autocomplete="off">
+                  <small class="pesan-error" id="err-p"></small>
+                </div>
+                <div class="isian">
+                  <label for="in-l">Lebar (l)</label>
+                  <input id="in-l" type="text" inputmode="decimal" placeholder="5" autocomplete="off">
+                  <small class="pesan-error" id="err-l"></small>
+                </div>
+                <div class="isian">
+                  <label for="in-t">Tinggi (t)</label>
+                  <input id="in-t" type="text" inputmode="decimal" placeholder="3" autocomplete="off">
+                  <small class="pesan-error" id="err-t"></small>
+                </div>
+              </div>
+              <div class="isian">
+                <label for="in-satuan">Satuan panjang</label>
+                <select id="in-satuan">
+                  <option value="mm">milimeter (mm)</option>
+                  <option value="cm" selected>sentimeter (cm)</option>
+                  <option value="dm">desimeter (dm)</option>
+                  <option value="m">meter (m)</option>
+                </select>
+              </div>
+              <div class="aksi-form">
+                <button type="submit" class="btn btn-utama">Hitung volume</button>
+                <button type="button" class="btn btn-terang" id="btn-hapus">Hapus</button>
+              </div>
+
+              <div class="contoh-cepat">
+                <small>Coba contoh:</small>
+                <button type="button" class="chip-contoh" data-p="6" data-l="4" data-t="10" data-s="cm">🧃 Kotak susu</button>
+                <button type="button" class="chip-contoh" data-p="20" data-l="10" data-t="5" data-s="cm">🧱 Batu bata</button>
+                <button type="button" class="chip-contoh" data-p="60" data-l="35" data-t="40" data-s="cm">🐠 Akuarium</button>
+                <button type="button" class="chip-contoh" data-p="4" data-l="2,5" data-t="1,5" data-s="m">🏊 Kolam</button>
+              </div>
+            </form>
+
+            <!-- Mode 2: cari ukuran yang hilang -->
+            <form id="form-cari" role="tabpanel" aria-labelledby="tab-cari" novalidate hidden>
+              <div class="isian">
+                <label for="in-dicari">Ukuran yang dicari</label>
+                <select id="in-dicari">
+                  <option value="t">Tinggi (t)</option>
+                  <option value="l">Lebar (l)</option>
+                  <option value="p">Panjang (p)</option>
+                </select>
+              </div>
+              <div class="baris-isian">
+                <div class="isian">
+                  <label for="in-v">Volume (V)</label>
+                  <input id="in-v" type="text" inputmode="decimal" placeholder="60" autocomplete="off">
+                  <small class="pesan-error" id="err-v"></small>
+                </div>
+                <div class="isian">
+                  <label for="in-a" id="lbl-a">Panjang (p)</label>
+                  <input id="in-a" type="text" inputmode="decimal" placeholder="5" autocomplete="off">
+                  <small class="pesan-error" id="err-a"></small>
+                </div>
+                <div class="isian">
+                  <label for="in-b" id="lbl-b">Lebar (l)</label>
+                  <input id="in-b" type="text" inputmode="decimal" placeholder="4" autocomplete="off">
+                  <small class="pesan-error" id="err-b"></small>
+                </div>
+              </div>
+              <div class="isian">
+                <label for="in-satuan2">Satuan panjang</label>
+                <select id="in-satuan2">
+                  <option value="mm">milimeter (mm) → volume dalam mm³</option>
+                  <option value="cm" selected>sentimeter (cm) → volume dalam cm³</option>
+                  <option value="dm">desimeter (dm) → volume dalam dm³</option>
+                  <option value="m">meter (m) → volume dalam m³</option>
+                </select>
+              </div>
+              <div class="aksi-form">
+                <button type="submit" class="btn btn-utama">Cari ukuran</button>
+                <button type="button" class="btn btn-terang" id="btn-hapus2">Hapus</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- ===== HASIL ===== -->
+          <div class="muncul tunda-1">
+            <div class="panggung">
+              <div id="balok-kalkulator" aria-hidden="true"></div>
+              <p class="panggung-petunjuk">↻ Bentuk balok mengikuti ukuran yang kamu masukkan</p>
+            </div>
+
+            <div class="hasil-kalkulator" id="hasil" aria-live="polite">
+              <p class="hasil-kosong">Hasil dan langkah perhitungan akan muncul di sini.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== RIWAYAT ===== -->
+        <div class="riwayat muncul" id="wadah-riwayat" hidden>
+          <div class="riwayat-kepala">
+            <h3>Riwayat hitunganmu</h3>
+            <button class="tombol-teks" id="btn-hapus-riwayat" style="margin:0">Hapus riwayat</button>
+          </div>
+          <ul id="daftar-riwayat"></ul>
+        </div>
+
+        <div class="tips muncul" style="margin-top:2rem">
+          <img src="assets/avatar-sofi.svg" alt="">
+          <p><strong>Tips Ka Sofi:</strong> Angka desimal boleh ditulis pakai koma, misalnya <b>2,5</b>.
+            Kalau ukurannya beda satuan (misalnya 1,2 m dan 80 cm), samakan dulu satuannya sebelum dimasukkan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NAVIGASI ================= -->
+    <div class="container">
+      <nav class="navigasi-langkah" aria-label="Navigasi langkah belajar">
+        <a href="rumus.html" class="btn-nav"><small>← Sebelumnya</small><b>Rumus Volume</b></a>
+        <a href="simulasi.html" class="btn-nav lanjut"><small>Selanjutnya →</small><b>Simulasi</b></a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/balok3d.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/kalkulator.js"></script>
+</body>
+</html>

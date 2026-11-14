@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rumus Volume Balok – BALOK CERDAS</title>
+  <meta name="description" content="Memahami asal rumus volume balok V = p × l × t lewat animasi kubus satuan.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="rumus">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= KEPALA HALAMAN ================= -->
+    <section class="kepala-halaman">
+      <div class="container">
+        <div class="indikator-langkah">
+          <span>Langkah 2 dari 6</span>
+          <span class="titik-langkah" aria-hidden="true">
+            <i class="selesai"></i><i class="sekarang"></i><i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <h1>Rumus Volume Balok</h1>
+        <p>Dari mana sih rumus V = p × l × t berasal? Kita temukan sendiri dengan menyusun kubus satuan!</p>
+      </div>
+    </section>
+
+    <!-- ================= APA ITU VOLUME ================= -->
+    <section class="bagian" style="padding-bottom:2rem">
+      <div class="container" style="max-width:820px">
+        <div class="sapaan terang muncul" style="max-width:none">
+          <img src="assets/avatar-sofi.svg" alt="Avatar Ka Sofi">
+          <div class="sapaan-balon">
+            <span class="sapaan-nama">Ka Sofi</span>
+            <b>Volume</b> adalah ukuran seberapa banyak ruang di dalam sebuah bangun.
+            Cara gampangnya: hitung ada berapa <strong>kubus satuan</strong> (kubus kecil berukuran 1 × 1 × 1) yang muat sampai balok penuh.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ANIMASI KUBUS SATUAN ================= -->
+    <section class="bagian" style="padding-top:1rem">
+      <div class="container">
+        <div class="bagian-judul muncul">
+          <span class="kecil">Ayo mencoba</span>
+          <h2>Isi balok dengan kubus satuan</h2>
+          <p>Balok di bawah berukuran p = 4, l = 3, dan t = 3. Tekan tombolnya dan perhatikan cara menghitungnya.</p>
+        </div>
+
+        <div class="dua-kolom atas">
+          <div class="muncul">
+            <div class="panggung">
+              <div id="balok-isi" aria-label="Balok berukuran 4 kali 3 kali 3 yang diisi kubus satuan"></div>
+              <p class="panggung-petunjuk">↻ Geser balok untuk memutarnya</p>
+            </div>
+
+            <div class="kontrol-isi">
+              <button class="btn btn-utama btn-kecil" id="btn-lapis">+ Tambah 1 lapis</button>
+              <button class="btn btn-terang btn-kecil" id="btn-penuh">Isi sampai penuh</button>
+              <button class="btn btn-terang btn-kecil" id="btn-kosong">↺ Kosongkan</button>
+            </div>
+
+            <div class="penghitung" aria-live="polite">
+              <div><small>Lapisan terisi</small><b id="info-lapis">0 dari 3</b></div>
+              <div><small>Jumlah kubus satuan</small><b id="info-kubus">0</b></div>
+            </div>
+          </div>
+
+          <ol class="langkah-pikir muncul tunda-1">
+            <li id="pikir-1">
+              <span class="nomor-langkah">1</span>
+              <div>
+                <h3>Satu baris</h3>
+                <p>Sepanjang <b>panjang</b> balok muat <b>4</b> kubus.</p>
+              </div>
+            </li>
+            <li id="pikir-2">
+              <span class="nomor-langkah">2</span>
+              <div>
+                <h3>Satu lapis</h3>
+                <p>Ada <b>3</b> baris ke belakang (sepanjang <b>lebar</b>), jadi satu lapis berisi
+                  <span class="rumus">4 × 3 = 12</span> kubus. Ini sama dengan <b>luas alas</b>!</p>
+              </div>
+            </li>
+            <li id="pikir-3">
+              <span class="nomor-langkah">3</span>
+              <div>
+                <h3>Semua lapis</h3>
+                <p>Ada <b>3</b> lapis ke atas (sepanjang <b>tinggi</b>), jadi seluruhnya
+                  <span class="rumus">12 × 3 = 36</span> kubus satuan.</p>
+              </div>
+            </li>
+            <li id="pikir-4">
+              <span class="nomor-langkah">★</span>
+              <div>
+                <h3>Kesimpulan</h3>
+                <p>Volume = <span class="rumus">4 × 3 × 3 = 36</span> satuan kubik.
+                  Artinya: <b>panjang × lebar × tinggi</b>.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RUMUS ================= -->
+    <section class="bagian peta-belajar">
+      <div class="container" style="max-width:820px">
+        <div class="kotak-rumus muncul">
+          <span class="label-kecil">Rumus volume balok</span>
+          <div class="rumus-besar">
+            <span class="v">V</span> = p <span class="x">×</span> l <span class="x">×</span> t
+          </div>
+          <div class="keterangan-rumus">
+            <span><b>V</b> = volume</span>
+            <span><b>p</b> = panjang</span>
+            <span><b>l</b> = lebar</span>
+            <span><b>t</b> = tinggi</span>
+          </div>
+          <div class="rumus-alt">atau &nbsp; V = Luas alas × tinggi</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SATUAN VOLUME ================= -->
+    <section class="bagian">
+      <div class="container dua-kolom atas">
+        <div class="teks-materi muncul">
+          <span class="bagian-judul" style="text-align:left; margin:0"><span class="kecil">Satuan volume</span></span>
+          <h2>Satuan volume selalu "kubik"</h2>
+          <p>Karena volume didapat dari tiga ukuran yang dikalikan, satuannya diberi pangkat 3. Contoh: cm × cm × cm = cm³.</p>
+
+          <table class="tabel-satuan">
+            <thead>
+              <tr><th>Satuan</th><th>Dipakai untuk</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>cm³</td><td>Benda kecil, misalnya kotak pensil atau kotak susu</td></tr>
+              <tr><td>dm³</td><td>Sama dengan <b>liter</b>, misalnya botol air atau ember</td></tr>
+              <tr><td>m³</td><td>Benda besar, misalnya kamar, bak mandi, atau kolam</td></tr>
+            </tbody>
+          </table>
+
+          <div class="tangga-satuan" aria-label="Tangga konversi satuan volume">
+            <span>m³</span><em>×1.000<br>→</em><span>dm³</span><em>×1.000<br>→</em><span>cm³</span>
+          </div>
+          <p class="catatan-kecil" style="text-align:center">
+            1 dm³ = 1 liter &nbsp;·&nbsp; 1 cm³ = 1 mL &nbsp;·&nbsp; 1 m³ = 1.000 liter
+          </p>
+        </div>
+
+        <div class="muncul tunda-1">
+          <div class="tips">
+            <img src="assets/avatar-sofi.svg" alt="">
+            <p><strong>Tips Ka Sofi:</strong> Sebelum mengalikan, pastikan <b>satuannya sama</b> dulu!
+              Misalnya p = 2 m dan l = 50 cm. Ubah dulu 2 m menjadi 200 cm, baru dikalikan.</p>
+          </div>
+
+          <h3 style="margin-top:2rem">Mencari ukuran yang belum diketahui</h3>
+          <p style="color:var(--teks-lembut)">Kalau volumenya sudah diketahui, rumusnya bisa dibalik dengan pembagian:</p>
+          <div class="grid-turunan">
+            <div class="turunan"><small>Mencari panjang</small><b>p = V : (l × t)</b></div>
+            <div class="turunan"><small>Mencari lebar</small><b>l = V : (p × t)</b></div>
+            <div class="turunan"><small>Mencari tinggi</small><b>t = V : (p × l)</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CEK PEMAHAMAN ================= -->
+    <section class="bagian peta-belajar">
+      <div class="container" style="max-width:760px">
+        <div class="bagian-judul muncul">
+          <span class="kecil">Cek pemahaman</span>
+          <h2>Coba hitung, yuk!</h2>
+          <p>Kerjakan dulu di buku catatanmu, lalu pilih jawabannya.</p>
+        </div>
+
+        <div class="cek-soal muncul" data-benar="V = 5 × 4 × 2 = 40 cm³." data-salah="Ingat, volume = p × l × t, semuanya dikalikan, bukan dijumlahkan.">
+          <h3><span>1.</span> Sebuah balok berukuran p = 5 cm, l = 4 cm, t = 2 cm. Berapa volumenya?</h3>
+          <div class="cek-pilihan">
+            <button>11 cm³</button>
+            <button>22 cm³</button>
+            <button data-jawaban>40 cm³</button>
+          </div>
+          <p class="cek-umpan" aria-live="polite"></p>
+        </div>
+
+        <div class="cek-soal muncul" data-benar="1 liter = 1 dm³ = 1.000 cm³." data-salah="Ingat: 1 liter = 1 dm³, dan 1 dm³ = 1.000 cm³.">
+          <h3><span>2.</span> 1 liter sama dengan…</h3>
+          <div class="cek-pilihan">
+            <button>10 cm³</button>
+            <button>100 cm³</button>
+            <button data-jawaban>1.000 cm³</button>
+          </div>
+          <p class="cek-umpan" aria-live="polite"></p>
+        </div>
+
+        <div class="cek-soal muncul" data-benar="t = V : (p × l) = 60 : (5 × 4) = 60 : 20 = 3 cm." data-salah="Pakai rumus t = V : (p × l). Hitung p × l dulu.">
+          <h3><span>3.</span> Volume sebuah balok 60 cm³, panjangnya 5 cm dan lebarnya 4 cm. Berapa tingginya?</h3>
+          <div class="cek-pilihan">
+            <button data-jawaban>3 cm</button>
+            <button>12 cm</button>
+            <button>15 cm</button>
+          </div>
+          <p class="cek-umpan" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NAVIGASI ================= -->
+    <div class="container">
+      <nav class="navigasi-langkah" aria-label="Navigasi langkah belajar">
+        <a href="materi.html" class="btn-nav"><small>← Sebelumnya</small><b>Mengenal Balok</b></a>
+        <a href="kalkulator.html" class="btn-nav lanjut"><small>Selanjutnya →</small><b>Kalkulator Volume</b></a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/balok3d.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/rumus.js"></script>
+</body>
+</html>

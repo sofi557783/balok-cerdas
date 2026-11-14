@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BALOK CERDAS – Belajar Volume Balok Bareng Ka Sofi</title>
+  <meta name="description" content="Media pembelajaran interaktif volume balok untuk siswa kelas VIII SMP bersama Ka Sofi.">
+  <link rel="icon" href="assets/avatar-sofi.svg" type="image/svg+xml">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="beranda">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-menu" id="menu-utama">
+          <li><a class="nav-link" data-halaman="beranda" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" data-halaman="materi" href="materi.html">Materi</a></li>
+          <li><a class="nav-link" data-halaman="rumus" href="rumus.html">Rumus</a></li>
+          <li><a class="nav-link" data-halaman="kalkulator" href="kalkulator.html">Kalkulator</a></li>
+          <li><a class="nav-link" data-halaman="simulasi" href="simulasi.html">Simulasi</a></li>
+          <li><a class="nav-link" data-halaman="contoh-soal" href="contoh-soal.html">Contoh Soal</a></li>
+          <li><a class="nav-link" data-halaman="kuis" href="kuis.html">Kuis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-teks">
+          <span class="lencana">📐 Matematika Kelas VIII SMP</span>
+          <h1>BALOK <span class="aksen">CERDAS</span></h1>
+          <p class="hero-sub">Belajar Volume Balok Bareng Ka Sofi</p>
+
+          <div class="sapaan">
+            <img src="assets/avatar-sofi.svg" alt="Avatar Ka Sofi">
+            <div class="sapaan-balon">
+              <span class="sapaan-nama">Ka Sofi</span>
+              Halo! Pernah kepikiran berapa banyak air yang muat di akuarium atau berapa kotak susu yang muat di dalam kardus?
+              Yuk, kita cari tahu bareng lewat <strong>volume balok</strong>!
+            </div>
+          </div>
+
+          <div class="hero-aksi">
+            <a href="materi.html" class="btn btn-utama">Mulai Belajar →</a>
+            <a href="kuis.html" class="btn btn-garis">Langsung Kuis</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div id="balok-hero" aria-label="Ilustrasi balok 3D yang berputar. Geser untuk memutar.">
+            <div class="kubus-melayang k1"></div>
+            <div class="kubus-melayang k2"></div>
+            <div class="kubus-melayang k3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TUJUAN PEMBELAJARAN ================= -->
+    <section class="bagian">
+      <div class="container">
+        <div class="bagian-judul muncul">
+          <span class="kecil">Tujuan Pembelajaran</span>
+          <h2>Setelah belajar di sini, kamu bisa…</h2>
+          <p>Tiga kemampuan ini akan kamu kuasai langkah demi langkah.</p>
+        </div>
+
+        <div class="grid-tiga">
+          <article class="kartu muncul tunda-1">
+            <div class="kartu-ikon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5"/><path d="M12 12v10"/>
+              </svg>
+            </div>
+            <h3>Mengenal balok</h3>
+            <p>Menyebutkan sisi, rusuk, dan titik sudut balok serta menemukan contohnya di sekitarmu.</p>
+          </article>
+
+          <article class="kartu muncul tunda-2">
+            <div class="kartu-ikon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/>
+              </svg>
+            </div>
+            <h3>Menghitung volume</h3>
+            <p>Memahami asal rumus <span class="rumus">V = p × l × t</span> dan menggunakannya dengan satuan yang tepat.</p>
+          </article>
+
+          <article class="kartu muncul tunda-3">
+            <div class="kartu-ikon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2Z"/>
+              </svg>
+            </div>
+            <h3>Memecahkan masalah</h3>
+            <p>Menyelesaikan soal cerita sehari-hari yang berhubungan dengan volume balok.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PETA BELAJAR ================= -->
+    <section class="bagian peta-belajar">
+      <div class="container">
+        <div class="bagian-judul muncul">
+          <span class="kecil">Peta Belajar</span>
+          <h2>Ikuti langkahnya berurutan, ya!</h2>
+          <p>Mulai dari mengenal balok sampai menguji kemampuanmu lewat kuis.</p>
+        </div>
+
+        <div class="grid-langkah">
+          <a href="materi.html" class="kartu-langkah muncul">
+            <span class="nomor-langkah">1</span>
+            <div><h3>Mengenal Balok</h3><p>Sisi, rusuk, dan titik sudut</p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+          <a href="rumus.html" class="kartu-langkah muncul tunda-1">
+            <span class="nomor-langkah">2</span>
+            <div><h3>Rumus Volume</h3><p>Dari kubus satuan ke <span class="rumus">V = p × l × t</span></p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+          <a href="kalkulator.html" class="kartu-langkah muncul tunda-2">
+            <span class="nomor-langkah">3</span>
+            <div><h3>Kalkulator</h3><p>Hitung volume balok sendiri</p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+          <a href="simulasi.html" class="kartu-langkah muncul">
+            <span class="nomor-langkah">4</span>
+            <div><h3>Simulasi</h3><p>Ubah ukuran, lihat volumenya berubah</p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+          <a href="contoh-soal.html" class="kartu-langkah muncul tunda-1">
+            <span class="nomor-langkah">5</span>
+            <div><h3>Contoh Soal</h3><p>Latihan beserta pembahasannya</p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+          <a href="kuis.html" class="kartu-langkah kuis muncul tunda-2">
+            <span class="nomor-langkah">★</span>
+            <div><h3>Kuis</h3><p>10 soal dengan nilai otomatis</p></div>
+            <span class="panah" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TIPS ================= -->
+    <section class="bagian">
+      <div class="container">
+        <div class="tips muncul">
+          <img src="assets/avatar-sofi.svg" alt="">
+          <p><strong>Tips Ka Sofi:</strong> Siapkan buku catatan, ya. Setiap kali menemukan hal baru, tulis dengan kata-katamu sendiri. Cara ini bikin materi lebih nempel di kepala!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/avatar-sofi.svg" alt="">
+        BALOK <span>CERDAS</span>
+      </a>
+      <p>Media pembelajaran Matematika Kelas VIII SMP · Dibuat oleh Ka Sofi</p>
+    </div>
+  </footer>
+
+  <script src="js/balok3d.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Balok 3D di beranda: berputar pelan, bisa digeser untuk memutar
+    new Balok3D(document.getElementById("balok-hero"), {
+      p: 6, l: 3, t: 4,
+      skala: "auto",
+      ukuranMaks: 200,
+      berputar: true
+    });
+  </script>
+</body>
+</html>
