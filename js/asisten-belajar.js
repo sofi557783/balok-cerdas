@@ -33,7 +33,7 @@ chatForm.addEventListener("submit", async (event) => {
     );
 
     try {
-        const response = await fetch("/api/chat", {
+        const response = await fetch("[https://ka-sofi-backend.vercel.app/api/chat](https://ka-sofi-backend.vercel.app/api/chat)", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
