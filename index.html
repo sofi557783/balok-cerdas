@@ -185,6 +185,40 @@
     </div>
   </footer>
 
+  <!-- Ka Sofi 💡-->
+<section class="Ka Sofi" id="Ka Sofi">
+    <div class="container">
+        <h2> TEMAN Belajar AI</h2>
+        <p>
+            Yuk, belajar volume balok bersama!
+            Aku akan membimbingmu langkah demi langkah.
+        </p>
+
+        <div class="chatbot-box">
+            <div class="chatbot-header">
+                <h3>Ka Sofi 💡</h3>
+                <span>Teman Belajar Matematika</span>
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+                <div class="bot-message">
+                    Halo! Ada soal volume balok yang ingin kamu pelajari?
+                    Ayo kita pecahkan bersama langkah demi langkah!
+                </div>
+            </div>
+
+            <form id="chat-form" class="chat-input-area">
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Tulis pertanyaanmu di sini..."
+                    required
+                >
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+    </div>
+</section>
   <script src="js/balok3d.js"></script>
   <script src="js/main.js"></script>
   <script>
@@ -196,5 +230,18 @@
       berputar: true
     });
   </script>
+  <script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="js/asisten-belajar.js"></script>
 </body>
 </html>
